@@ -11,7 +11,7 @@ option optimize_for = LITE_RUNTIME;
 
 package proto;
 
-option go_package = "./";
+option go_package = "./;go_fcm_receiver";
 
 // Build characteristics unique to the Chrome browser, and Chrome OS
 message ChromeBuildProto {

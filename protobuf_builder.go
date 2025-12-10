@@ -2,8 +2,9 @@ package go_fcm_receiver
 
 import (
 	"fmt"
-	"github.com/golang/protobuf/proto"
 	"strconv"
+
+	"google.golang.org/protobuf/proto"
 )
 
 func CreateLoginRequestRaw(androidId *uint64, securityToken *uint64, persistentIds []string) ([]byte, error) {
